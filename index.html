@@ -4,1094 +4,332 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow" />
-  <meta name="description" content="Official Privacy Policy and Terms of Use for The Participant Connection (TPC) mobile application by Knight Innovations LLC (New Jersey, United States) — v1.2.40 (Build 142). Original Effective Date: November 5, 2026. Last Revised: November 24, 2026." />
+  <meta name="description" content="Official Privacy Policy and Terms of Use for The Participant Connection (TPC) by Knight Innovations LLC (New Jersey, United States). Original Effective Date: November 5, 2026. Last Updated: December 11, 2026. Document Revision: 2.0." />
   <title>Privacy Policy &amp; Terms of Use — The Participant Connection (TPC) | Knight Innovations LLC</title>
-  <link rel="icon" type="image/png" href="./logo-160.png" />
   <style>
     :root {
-      --navy: #0B2A5B;
-      --navy-dark: #071D40;
-      --blue: #0284C7;
-      --blue-dark: #0369A1;
-      --emerald: #059669;
-      --emerald-bg: #ECFDF5;
-      --emerald-border: #A7F3D0;
-      --amber-text: #92400E;
-      --amber-bg: #FFFBEB;
-      --amber-border: #FDE68A;
-      --sky-bg: #F0F9FF;
-      --sky-border: #BAE6FD;
+      --navy: #142D4E;
+      --green: #003F25;
+      --mint: #EDF7F1;
+      --gold: #D4AF37;
+      --slate: #334155;
+      --border: #CBD5E1;
       --bg: #F8FAFC;
-      --surface: #FFFFFF;
-      --text: #0F172A;
-      --muted: #475569;
-      --border: #E2E8F0;
-      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
-      --radius: 14px;
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-    }
-
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      font-size: 16px;
-      overflow-x: hidden;
-    }
-
-    a {
-      color: var(--blue-dark);
-      text-decoration: underline;
-      text-underline-offset: 2px;
-      word-break: break-word;
-    }
-
-    a:hover,
-    a:focus-visible {
-      color: var(--navy);
-      outline: 2px solid var(--blue);
-      outline-offset: 2px;
-      border-radius: 3px;
-    }
-
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.87em;
-      background: #F1F5F9;
       color: #0F172A;
-      padding: 0.12em 0.4em;
-      border-radius: 5px;
-      border: 1px solid #E2E8F0;
-      word-break: break-word;
+      background: var(--bg);
+      line-height: 1.6;
     }
-
-    /* Header */
-    .hero {
-      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 55%, #114388 100%);
+    header {
+      background: linear-gradient(135deg, #0D203A 0%, #142D4E 65%, #003F25 100%);
       color: #FFFFFF;
-      padding: 28px 16px 26px;
-      border-bottom: 4px solid var(--emerald);
+      padding: 36px 20px;
+      text-align: center;
+      border-bottom: 4px solid var(--gold);
     }
-
-    .hero-inner {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .hero-logo {
-      width: 68px;
-      height: 68px;
-      border-radius: 16px;
-      background: #FFFFFF;
-      padding: 4px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-      flex-shrink: 0;
-      object-fit: contain;
-    }
-
-    .hero-copy {
-      flex: 1 1 260px;
-      min-width: 0;
-    }
-
-    .hero-kicker {
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
+    header .kicker {
+      font-size: 12px;
+      letter-spacing: 1.3px;
       text-transform: uppercase;
       color: #A7F3D0;
-      margin: 0 0 4px;
+      font-weight: 700;
+      margin-bottom: 8px;
     }
-
-    .hero h1 {
-      margin: 0 0 6px;
-      font-size: clamp(1.42rem, 3.1vw, 1.98rem);
-      line-height: 1.2;
-      font-weight: 800;
-      color: #FFFFFF;
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      line-height: 1.25;
     }
-
-    .hero-subtitle {
-      margin: 0;
+    header p {
+      margin: 0 auto 14px;
+      max-width: 780px;
       color: #E2E8F0;
-      font-size: 0.96rem;
+      font-size: 15px;
     }
-
     .meta-strip {
-      max-width: 960px;
-      margin: 16px auto 0;
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 13px;
+      color: #F8FAFC;
+    }
+    .meta-strip a { color: #FDE68A; }
+    nav {
+      max-width: 980px;
+      margin: 18px auto 0;
+      padding: 0 16px;
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 8px;
     }
-
-    .meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      color: #FFFFFF;
-      padding: 5px 11px;
-      border-radius: 999px;
-      font-size: 0.81rem;
-      font-weight: 600;
-    }
-
-    .meta-pill a {
-      color: #E0F2FE;
-      text-decoration: underline;
-    }
-
-    /* Sticky Quick Nav */
-    .quick-nav-wrap {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-    }
-
-    .quick-nav {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 10px 16px;
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: thin;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .quick-nav a {
-      flex: 0 0 auto;
-      text-decoration: none;
-      color: var(--navy);
-      background: #F1F5F9;
+    nav a {
+      background: #FFFFFF;
       border: 1px solid var(--border);
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      white-space: nowrap;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
-
-    .quick-nav a:hover,
-    .quick-nav a:focus-visible {
-      background: #E0F2FE;
-      border-color: var(--blue);
-      color: var(--navy-dark);
-    }
-
-    .quick-nav a.terms-pill {
-      background: #ECFEFF;
-      border-color: #A5F3FC;
-      color: #155E75;
-    }
-
-    /* Main Container */
     main {
-      max-width: 960px;
-      margin: 22px auto 44px;
+      max-width: 980px;
+      margin: 22px auto 48px;
       padding: 0 16px;
     }
-
-    .card {
-      background: var(--surface);
+    section {
+      background: #FFFFFF;
       border: 1px solid var(--border);
-      border-radius: var(--radius);
+      border-radius: 14px;
       padding: 22px 24px;
-      margin-bottom: 20px;
-      box-shadow: var(--shadow);
-      scroll-margin-top: 78px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
     }
-
-    .card h2 {
-      margin: 0 0 12px;
-      font-size: clamp(1.16rem, 2.4vw, 1.4rem);
+    h2 {
+      margin-top: 0;
       color: var(--navy);
+      font-size: 20px;
+      border-bottom: 2px solid var(--mint);
       padding-bottom: 8px;
-      border-bottom: 2px solid #E2E8F0;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
     }
-
-    .card h3 {
-      margin: 18px 0 8px;
-      font-size: 1.03rem;
-      color: #1E293B;
+    h3 {
+      color: var(--green);
+      font-size: 16px;
+      margin-bottom: 6px;
     }
-
-    .card p {
-      margin: 0 0 12px;
-    }
-
-    .card p:last-child,
-    .card ul:last-child,
-    .card ol:last-child {
-      margin-bottom: 0;
-    }
-
-    ul, ol {
-      margin: 8px 0 14px;
-      padding-left: 22px;
-    }
-
-    li {
-      margin-bottom: 7px;
-    }
-
-    .identity-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 10px 18px;
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin: 12px 0 16px;
-      font-size: 0.92rem;
-    }
-
-    .identity-grid div strong {
-      color: var(--navy);
-    }
-
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .summary-tile {
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--blue);
-      border-radius: 10px;
-      padding: 13px 14px;
-    }
-
-    .summary-tile.green {
-      border-left-color: var(--emerald);
-      background: #F4FBF8;
-    }
-
-    .summary-tile.navy {
-      border-left-color: var(--navy);
-    }
-
-    .summary-tile strong {
-      display: block;
-      color: var(--navy);
-      font-size: 0.94rem;
-      margin-bottom: 4px;
-    }
-
-    .summary-tile span {
-      display: block;
-      font-size: 0.87rem;
-      color: var(--muted);
-    }
-
-    .callout {
-      border-radius: 10px;
-      padding: 14px 16px;
-      margin: 14px 0;
-      font-size: 0.93rem;
-      border: 1px solid transparent;
-    }
-
-    .callout > strong:first-child {
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    .callout.green {
-      background: var(--emerald-bg);
-      border-color: var(--emerald-border);
-      color: #065F46;
-    }
-
-    .callout.sky {
-      background: var(--sky-bg);
-      border-color: var(--sky-border);
-      color: #0C4A6E;
-    }
-
-    .callout.amber {
-      background: var(--amber-bg);
-      border-color: var(--amber-border);
-      color: var(--amber-text);
-    }
-
-    .callout.revision {
-      background: #F0F9FF;
-      border: 1px solid #93C5FD;
-      border-left: 4px solid var(--navy);
-      color: #0F172A;
-    }
-
     .badge {
       display: inline-block;
-      font-size: 0.72rem;
+      background: var(--mint);
+      color: var(--green);
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      padding: 3px 8px;
+      padding: 3px 9px;
       border-radius: 999px;
+      border: 1px solid #86EFAC;
+      margin-left: 8px;
       vertical-align: middle;
     }
-
-    .badge-operational {
-      background: #DCFCE7;
-      color: #166534;
-      border: 1px solid #86EFAC;
-    }
-
-    .badge-coming-soon {
-      background: #FEF3C7;
-      color: #92400E;
-      border: 1px solid #FCD34D;
-    }
-
-    .badge-revised {
-      background: #DBEAFE;
-      color: #1E3A8A;
-      border: 1px solid #93C5FD;
-    }
-
-    /* Responsive Table */
-    .table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      margin: 12px 0 4px;
-      border: 1px solid var(--border);
+    .notice-box {
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-left: 4px solid var(--gold);
       border-radius: 10px;
+      padding: 14px 16px;
+      margin: 12px 0;
     }
-
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 620px;
-      font-size: 0.9rem;
-      background: #FFFFFF;
-    }
-
-    th,
-    td {
-      text-align: left;
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-
-    th {
-      background: #F1F5F9;
-      color: var(--navy);
-      font-weight: 700;
-      font-size: 0.82rem;
-      text-transform: uppercase;
-      letter-spacing: 0.03em;
-    }
-
-    tr:last-child td {
-      border-bottom: none;
-    }
-
-    .lang-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin: 10px 0 12px;
-      padding: 0;
-      list-style: none;
-    }
-
-    .lang-list li {
-      margin: 0;
-      background: #F1F5F9;
-      border: 1px solid #CBD5E1;
-      border-radius: 8px;
-      padding: 4px 10px;
-      font-size: 0.84rem;
-      font-weight: 600;
-      color: #1E293B;
-    }
-
-    .card.terms-card {
-      border: 2px solid #BAE6FD;
-      background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
-    }
-
-    address.contact-box {
-      font-style: normal;
-      background: #F8FAFC;
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--navy);
-      border-radius: 10px;
-      padding: 15px 18px;
-      line-height: 1.75;
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 12px;
       margin-top: 10px;
     }
-
+    .summary-card {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .summary-card h3 {
+      margin-top: 0;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
     footer {
-      max-width: 960px;
-      margin: 0 auto 36px;
-      padding: 16px;
       text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    @media (max-width: 640px) {
-      .hero {
-        padding: 22px 14px 20px;
-      }
-
-      .hero-logo {
-        width: 56px;
-        height: 56px;
-      }
-
-      .card {
-        padding: 18px 16px;
-        border-radius: 12px;
-      }
-
-      body {
-        font-size: 15.5px;
-      }
-
-      .table-wrap {
-        overflow-x: visible;
-        border: none;
-        border-radius: 0;
-      }
-
-      table,
-      thead,
-      tbody,
-      th,
-      td,
-      tr {
-        display: block;
-        width: 100%;
-        min-width: 0;
-      }
-
-      thead {
-        display: none;
-      }
-
-      tbody tr {
-        border: 1px solid var(--border);
-        border-radius: 10px;
-        margin-bottom: 12px;
-        padding: 10px 12px;
-        background: #F8FAFC;
-      }
-
-      tbody tr:last-child {
-        margin-bottom: 0;
-      }
-
-      tbody td {
-        border-bottom: 1px solid #E2E8F0;
-        padding: 8px 2px;
-      }
-
-      tbody td:last-child {
-        border-bottom: none;
-        padding-bottom: 2px;
-      }
-
-      tbody td[data-label]::before {
-        content: attr(data-label);
-        display: block;
-        font-size: 0.74rem;
-        font-weight: 700;
-        text-transform: uppercase;
-        letter-spacing: 0.04em;
-        color: var(--navy);
-        margin-bottom: 3px;
-      }
-    }
-
-    @media print {
-      @page {
-        size: letter;
-        margin: 0.55in 0.55in 0.6in 0.55in;
-      }
-
-      body {
-        background: #FFFFFF;
-        font-size: 10.5pt;
-        line-height: 1.5;
-      }
-
-      .quick-nav-wrap {
-        display: none !important;
-      }
-
-      .hero {
-        background: #0B2A5B !important;
-        padding: 18px 18px 16px;
-        border-radius: 10px;
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      .meta-pill,
-      .callout,
-      .summary-tile,
-      .badge,
-      .identity-grid,
-      .lang-list li,
-      th,
-      address.contact-box {
-        -webkit-print-color-adjust: exact;
-        print-color-adjust: exact;
-      }
-
-      main {
-        margin: 14px auto 18px;
-        padding: 0;
-      }
-
-      .card {
-        box-shadow: none;
-        padding: 14px 16px;
-        margin-bottom: 12px;
-        border-radius: 8px;
-        break-inside: auto;
-      }
-
-      .card h2,
-      .card h3 {
-        break-after: avoid;
-        page-break-after: avoid;
-      }
-
-      .summary-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-      }
-
-      #contact {
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-
-      .callout,
-      .summary-tile,
-      .identity-grid,
-      address.contact-box,
-      tr {
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-
-      .table-wrap {
-        overflow: visible;
-      }
-
-      table {
-        min-width: 0;
-        font-size: 9.2pt;
-      }
-
-      th,
-      td {
-        padding: 7px 8px;
-      }
-
-      footer {
-        margin: 10px auto 0;
-        padding: 8px 0;
-        font-size: 8.8pt;
-      }
+      color: var(--slate);
+      font-size: 13px;
+      padding: 24px 16px 40px;
+      border-top: 1px solid var(--border);
+      background: #FFFFFF;
     }
   </style>
 </head>
 <body>
-  <header class="hero">
-    <div class="hero-inner">
-      <img src="./logo-160.png" alt="The Participant Connection logo" class="hero-logo" width="68" height="68" />
-      <div class="hero-copy">
-        <p class="hero-kicker">Knight Innovations LLC &bull; Inform &bull; Support &bull; Empower</p>
-        <h1>The Participant Connection (TPC) — Privacy Policy &amp; Terms of Use</h1>
-        <p class="hero-subtitle">Independent personal organization and document-management application for clinical research participants on Android, iPhone, and iPad.</p>
-      </div>
-    </div>
-    <div class="meta-strip" aria-label="Document metadata">
-      <span class="meta-pill">Developer: Knight Innovations LLC (New Jersey, United States)</span>
-      <span class="meta-pill">Original Effective Date: November 5, 2026</span>
-      <span class="meta-pill">Last Revised: November 24, 2026</span>
-      <span class="meta-pill">Verified App Release: v1.2.40 (Build 142)</span>
-      <span class="meta-pill">Package / Bundle ID: com.theparticipantconnection.app</span>
-      <span class="meta-pill">Public URL: <a href="https://tpconn.github.io/">https://tpconn.github.io/</a></span>
+  <header>
+    <div class="kicker">Knight Innovations LLC &bull; Proudly American-Owned &bull; Based in South Jersey, USA</div>
+    <h1>The Participant Connection (TPC) &mdash; Privacy Policy &amp; Terms of Use</h1>
+    <p>Personal clinical research organization, Informed Consent Form (ICF) scanner and wallet, study expense tracking, and health reference companion.</p>
+    <div class="meta-strip">
+      <strong>Publisher:</strong> <a href="https://www.knightinnovationsllc.com/" target="_blank" rel="noopener">Knight Innovations LLC</a> &bull;
+      <strong>Effective Date:</strong> November 5, 2026 &bull;
+      <strong>Last Updated:</strong> December 11, 2026 &bull;
+      <strong>Document Revision:</strong> 2.0
     </div>
   </header>
 
-  <nav class="quick-nav-wrap" aria-label="Section navigation">
-    <div class="quick-nav">
-      <a href="#overview">Overview</a>
-      <a href="#private-documents">Private Document Handling</a>
-      <a href="#local-data">On-Device Data</a>
-      <a href="#encrypted-backups">Encrypted Backups &amp; Exports</a>
-      <a href="#cloud-backup">Opt-In Cloud Backup</a>
-      <a href="#online-features">Online Services &amp; Third Parties</a>
-      <a href="#permissions">Permissions &amp; Biometrics</a>
-      <a href="#subscriptions">Subscriptions</a>
-      <a href="#study-opps">Study Opps &amp; Oppie Demo</a>
-      <a href="#retention">Retention &amp; Rights</a>
-      <a href="#terms" class="terms-pill">Terms of Use</a>
-      <a href="#contact">Contact</a>
-    </div>
+  <nav aria-label="Document Sections">
+    <a href="#overview">Overview</a>
+    <a href="#core-vs-optional">Mandatory vs. Optional</a>
+    <a href="#local-data">Local Storage &amp; Security</a>
+    <a href="#accounts-sync">Accounts &amp; Entitlement Sync</a>
+    <a href="#cloud-backup">Optional Cloud Backups &amp; Exports</a>
+    <a href="#third-party">Third-Party Services &amp; Permissions</a>
+    <a href="#subscriptions">Subscriptions</a>
+    <a href="#retention-deletion">Retention &amp; Account Deletion</a>
+    <a href="#health-disclaimer">Health &amp; Study Disclaimers</a>
+    <a href="#terms">Terms of Use</a>
+    <a href="#contact">Customer Support</a>
   </nav>
 
   <main>
-    <section id="overview" class="card">
-      <h2>1. Overview, Legal Ownership &amp; Revision Notice <span class="badge badge-revised">Revised Nov 24, 2026</span></h2>
+    <section id="overview">
+      <h2>1. Overview, Legal Ownership &amp; Revision Notice <span class="badge">Revision 2.0</span></h2>
+      <p>The Participant Connection (<strong>TPC</strong>) is developed and published by <strong>Knight Innovations LLC</strong> (New Jersey, United States; <a href="https://www.knightinnovationsllc.com/" target="_blank" rel="noopener">https://www.knightinnovationsllc.com/</a>). Support and privacy inquiries are handled at <a href="mailto:contact@knightinnovationsllc.com">contact@knightinnovationsllc.com</a> or via <a href="https://www.knightinnovationsllc.com/contact" target="_blank" rel="noopener">our online contact page</a>.</p>
+      <p>TPC uses a <strong>local-first privacy architecture</strong> supported by a strictly scoped <strong>Knight Innovations LLC Account, Subscription &amp; Cross-Device Entitlement Service</strong>. We do <strong>not</strong> sell your personal information, serve third-party advertisements, use advertising tracking SDKs, or share your clinical study records with data brokers, trial sponsors, or marketing third parties.</p>
+      <p>This policy uses an independent legal revision number and effective/last-updated dates so routine software maintenance releases that do not materially alter privacy practices or terms do not require changing store legal URLs.</p>
+    </section>
 
-      <div class="identity-grid" aria-label="Application and legal entity identification">
-        <div><strong>Application Name:</strong> The Participant Connection (TPC)</div>
-        <div><strong>Developer / Legal Entity:</strong> Knight Innovations LLC</div>
-        <div><strong>Business Location:</strong> New Jersey, United States</div>
-        <div><strong>Privacy &amp; Support Email:</strong> <a href="mailto:theparticipantconnection@gmail.com">theparticipantconnection@gmail.com</a></div>
-        <div><strong>Platforms:</strong> Android (Google Play) &amp; iOS / iPadOS (Apple App Store)</div>
-        <div><strong>Package / Bundle ID:</strong> <code>com.theparticipantconnection.app</code> (Apple App ID: <code>6831811813</code>)</div>
-        <div><strong>Original Effective Date:</strong> November 5, 2026</div>
-        <div><strong>Last Revised Date:</strong> November 24, 2026 (Verified App Release: <strong>v1.2.40 / Build 142</strong>)</div>
-        <div><strong>Public Privacy Policy URL:</strong> <a href="https://tpconn.github.io/">https://tpconn.github.io/</a></div>
-        <div><strong>Terms of Use URL:</strong> <a href="https://tpconn.github.io/#terms">https://tpconn.github.io/#terms</a></div>
-      </div>
-
-      <div class="callout revision">
-        <strong>Revision Notice — November 24, 2026 (Retaining Original Effective Date of November 5, 2026)</strong>
-        This Privacy Policy has been updated to: (1) reflect developer legal ownership under <strong>Knight Innovations LLC (New Jersey, United States)</strong>; (2) provide explicit clarifications regarding voluntary private document uploads, non-affiliation with clinical research facilities or sponsors, absence of developer document access, and participant-controlled sharing and backups; and (3) synchronize all feature, encryption, billing, SDK diagnostic, and external-link disclosures directly with <strong>The Participant Connection v1.2.40 (Build 142)</strong>.
-      </div>
-
-      <p>
-        This Privacy Policy explains how <strong>Knight Innovations LLC</strong> (&ldquo;<strong>Knight Innovations</strong>,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;), a New Jersey limited liability company, handles information in connection with <strong>The Participant Connection</strong> (&ldquo;<strong>TPC</strong>&rdquo; or &ldquo;the App&rdquo;) mobile application on <strong>Android</strong> and <strong>iOS / iPadOS</strong>.
-      </p>
-      <p>
-        <em>Scope Clarification:</em> This policy governs <strong>The Participant Connection (TPC)</strong> mobile application only. It is separate from the standalone <strong>Oppie Study Discovery Privacy Policy</strong> published on the Knight Innovations LLC business website, which governs external Oppie study-discovery channels and web services.
-      </p>
-
-      <div class="callout sky">
-        <strong>Supported Languages (12 Interface Languages)</strong>
-        This hosted Privacy Policy &amp; Terms page is published in English. Inside TPC v1.2.40 (Build 142), onboarding notices, privacy disclosures, subscription disclosures, backup explanations, and user interface controls are localized across <strong>12 languages</strong>:
-      </div>
-
-      <ul class="lang-list" aria-label="12 supported app languages">
-        <li>English (<code>en</code>)</li>
-        <li>Spanish / Español (<code>es</code>)</li>
-        <li>German / Deutsch (<code>de</code>)</li>
-        <li>Simplified Chinese / 简体中文 (<code>zh</code> / <code>zh-Hans</code>)</li>
-        <li>Japanese / 日本語 (<code>ja</code>)</li>
-        <li>French / Français (<code>fr</code>)</li>
-        <li>Vietnamese / Tiếng Việt (<code>vi</code>)</li>
-        <li>Filipino / Tagalog (<code>fil</code> / <code>tl</code>)</li>
-        <li>Korean / 한국어 (<code>ko</code>)</li>
-        <li>Arabic / العربية (<code>ar</code>, RTL)</li>
-        <li>Thai / ไทย (<code>th</code>)</li>
-        <li>Portuguese (Brazil) / Português (Brasil) (<code>pt-BR</code> / <code>pt</code>)</li>
-      </ul>
-
+    <section id="core-vs-optional">
+      <h2>2. Mandatory Core Functionality vs. Optional Features</h2>
+      <p>TPC separates core on-device functionality from optional online or device features so you remain in control of what data leaves your device:</p>
       <div class="summary-grid">
-        <div class="summary-tile green">
-          <strong>No Developer Accounts or Servers</strong>
-          <span>TPC requires no user accounts or logins and operates zero developer backend servers, cloud document databases, advertising SDKs, or developer analytics SDKs.</span>
-        </div>
-        <div class="summary-tile navy">
-          <strong>Participant-Owned Local Vault</strong>
-          <span>Documents, Informed Consent copies, IDs, receipts, lab reports, study schedules, and checklists are stored locally on your device by default.</span>
-        </div>
-        <div class="summary-tile">
-          <strong>Client-Side AES-256-GCM Backups</strong>
-          <span>All newly exported full backups are encrypted on your device before saving locally or uploading via optional opt-in cloud backup.</span>
-        </div>
-        <div class="summary-tile">
-          <strong>Transparent External Services</strong>
-          <span>Optional user-initiated online actions, Google Play / Apple billing, and bundled platform SDK diagnostics are fully disclosed in Sections 5, 6, and 8.</span>
-        </div>
-      </div>
-
-      <div class="callout amber">
-        <strong>Important Notice About Online Features &amp; Platform Services</strong>
-        Although TPC stores your personal records and uploaded documents locally on your device by default, the App is <strong>not strictly offline-only</strong>. Specific optional user-initiated features—along with Google Play / Apple App Store billing and Android Google ML Kit SDK services—connect over HTTPS as transparently detailed in Sections 5, 6, 8, and 9 below.
-      </div>
-    </section>
-
-    <section id="private-documents" class="card">
-      <h2>2. Private Document Handling &amp; Clinical Research Non-Affiliation <span class="badge badge-operational">Verified in Build 142</span></h2>
-      <p>
-        Because clinical research participants often manage sensitive personal records, Knight Innovations LLC provides the following explicit commitments regarding private documents in <strong>The Participant Connection (TPC)</strong>, verified directly against the v1.2.40 (Build 142) application codebase:
-      </p>
-      <ol>
-        <li>
-          <strong>Personal Organization &amp; Document-Management App:</strong> TPC is an independent personal organization, educational reference, and document-management application designed to help individual participants organize their own schedules, checklists, expenses, and personal documents.
-        </li>
-        <li>
-          <strong>Knight Innovations LLC Does Not Conduct or Administer Clinical Research:</strong> Knight Innovations LLC does <strong>not</strong> conduct, sponsor, fund, recruit for, or administer clinical trials or medical research. Neither Knight Innovations LLC nor TPC is a clinical research facility, pharmaceutical sponsor, Contract Research Organization (CRO), hospital, Institutional Review Board (IRB) / Independent Ethics Committee (IEC), healthcare provider, or HIPAA-covered entity/business associate.
-        </li>
-        <li>
-          <strong>No Institutional Informed Consent Form Administration:</strong> TPC does <strong>not</strong> create, issue, provide, collect, witness, or administer Informed Consent Forms (ICFs) for or on behalf of any clinical research facility, sponsor, or investigator.
-        </li>
-        <li>
-          <strong>Voluntary Participant Uploads Only:</strong> Participants voluntarily choose whether to photograph, scan, upload, or import their own personal documents into TPC&rsquo;s local on-device wallet and record tools. Document entry is entirely optional.
-        </li>
-        <li>
-          <strong>Types of Personal Documents Participants May Store:</strong> Documents voluntarily added by the participant may include copies of Informed Consent Forms (ICFs), personal identification documents (such as a driver&rsquo;s license or passport copy for travel reference), expense receipts, laboratory reports, medical history documents, or any other personal records chosen by the participant.
-        </li>
-        <li>
-          <strong>No Collection or Access by Knight Innovations LLC:</strong> Verified against TPC v1.2.40 (Build 142), all private document images, imported PDFs, locally extracted OCR text, translated text, cropped/redacted copies, receipts, lab records, and notes are stored strictly inside the device&rsquo;s private local application sandbox (<code>AsyncStorage</code> and sandboxed <code>documentDirectory</code>) and processed on-device. <strong>Private document contents are not collected, transmitted to, stored by, viewed, or accessed by Knight Innovations LLC.</strong>
-        </li>
-        <li>
-          <strong>No Automatic Third-Party Sharing:</strong> Private documents stored in TPC are <strong>never</strong> automatically shared with clinical research facilities, sponsors, CROs, IRBs, healthcare providers, data brokers, advertisers, or unrelated third parties. On Android, automatic Android OS cloud backup is explicitly disabled (<code>android:allowBackup="false"</code>, <code>backup_rules.xml</code>, and <code>data_extraction_rules.xml</code>).
-        </li>
-        <li>
-          <strong>Full Participant Control Over Exports &amp; Sharing:</strong> Participants retain sole control over whether and how any document leaves their device—for example, when explicitly saving or sharing a PDF, spreadsheet, cropped/redacted photo, encrypted backup archive, or user-selected text excerpt via the device&rsquo;s Share Sheet, email app, or file picker.
-        </li>
-        <li>
-          <strong>Optional Encrypted Backups Clearly Defined:</strong> Full backup creation is strictly user-initiated or user-opted-in, encrypted client-side with <strong>AES-256-GCM (<code>TPC_ENC1</code>)</strong> before leaving the app sandbox, and saved only to storage locations chosen by the participant (local device/external storage or, if explicitly opted in and active, the participant&rsquo;s own private Google Drive Hidden App Data or private Apple iCloud Drive container—never Knight Innovations LLC servers). See Sections 4 and 5 for full technical details.
-        </li>
-        <li>
-          <strong>Accurate Account, Billing, Diagnostic &amp; Third-Party Disclosures:</strong> TPC does not create Knight Innovations LLC user accounts. Paid subscriptions are processed solely by Google Play Billing or Apple StoreKit 2 (Section 8). Bundled Android platform libraries (Google ML Kit / Google Play Services) may transmit standard technical SDK diagnostics to Google without transmitting your document photos or text, and user-initiated external services (driving route mileage lookup, Google Docs/Sheets resources, ChatGPT handoff, or optional public Oppie Demo Telegram preview links) operate strictly as disclosed in Sections 6 and 9.
-        </li>
-      </ol>
-    </section>
-
-    <section id="local-data" class="card">
-      <h2>3. Information You Enter &amp; Store Locally on Your Device <span class="badge badge-operational">Active in v1.2.40 (Build 142)</span></h2>
-      <p>
-        Information you choose to enter, photograph, scan, or import in TPC is saved locally inside your device&rsquo;s private application sandbox (<code>AsyncStorage</code> and the app&rsquo;s sandboxed <code>documentDirectory</code>). Knight Innovations LLC cannot remotely view, access, or retrieve these records.
-      </p>
-      <ul>
-        <li>
-          <strong>My Study Tracker:</strong> Clinical study titles, protocol labels, clinic names, clinic addresses, clinic phone numbers and email addresses, screening dates, check-in/checkout dates, follow-up visit dates, personal reminders, local notification timing preferences (including visit alarms and countdown reminders), and notes.
-        </li>
-        <li>
-          <strong>ICF Scanner &amp; Wallet:</strong> Voluntarily photographed, scanned, or imported Informed Consent Form (ICF) pages, personal identification copies, or other participant-chosen documents (images or PDFs), locally extracted Optical Character Recognition (OCR) text, translated text, cropped or permanently pixel-redacted copies you save, and personal notes.
-        </li>
-        <li>
-          <strong>My Lab Reports, Medical History &amp; Study Medications:</strong> User-entered screening and study laboratory values, imported medical documents/PDFs/images, diagnosis and surgical history notes, study medication names, dosages, logs, and drug half-life reference records.
-        </li>
-        <li>
-          <strong>Expense &amp; Mileage Tracker:</strong> Clinical study trips, separate personal trips, trip summaries, expense line items (lodging, flights, rental cars, mileage, fuel/tolls/parking, rideshare/taxi, meals, and custom categories), camera-captured or imported receipt images/PDFs, tax-recordkeeping flags, and recoverable items in an on-device Recently Deleted bin.
-        </li>
-        <li>
-          <strong>Tools, Measurements, Packing &amp; Shopping Lists:</strong> Blood pressure (including arm preference), heart rate, temperature, weight, BMI calculations, blood glucose readings and unit preferences, What to Bring checklists, Personal Packing Lists, Restricted Items references, and Shopping Lists (including 100% offline 12-language grocery/retail auto-categorization and the optional local Android <em>TPC Shopping Cart</em> Home Screen shortcut added in Build 141–142).
-        </li>
-        <li>
-          <strong>App Preferences &amp; Local Entitlement Cache:</strong> Selected interface language, User Agreement acceptance timestamp, optional App Lock setting, optional cloud backup preferences, helpful-hint dismissal flags, and a local store subscription entitlement cache (including an on-device Android Keystore / Apple Keychain verification record for offline grace validation).
-        </li>
-      </ul>
-
-      <div class="callout green">
-        <strong>Android OS Auto-Backup &amp; Remote OTA Code Updates Disabled</strong>
-        On Android, automatic OS Auto Backup is explicitly disabled (<code>android:allowBackup="false"</code>, <code>backup_rules.xml</code>, and <code>data_extraction_rules.xml</code>) so private participant documents and study records are never automatically uploaded into generic device backups. Remote over-the-air JavaScript code updates (Expo Updates) are also disabled (<code>enabled: false</code>, <code>checkAutomatically: "NEVER"</code>).
-      </div>
-    </section>
-
-    <section id="encrypted-backups" class="card">
-      <h2>4. Encrypted Backups, Legacy Restores &amp; Unencrypted File Exports <span class="badge badge-operational">Active in v1.2.40 (Build 142)</span></h2>
-
-      <h3>A. Full Participant Data Backups (Mandatory Client-Side AES-256-GCM Encryption)</h3>
-      <p>
-        Whenever you create a full Data Backup in v1.2.40 (Build 142)—whether saved manually to device/external storage, shared via the OS Share Sheet, or uploaded via opt-in Cloud Backup—the archive is encrypted on your device <strong>before leaving local staging</strong>:
-      </p>
-      <ul>
-        <li>
-          <strong>Cipher &amp; Key Derivation:</strong> Client-side <strong>AES-256-GCM</strong> (<code>TPC_ENC1</code> authenticated binary envelope) derived from your required Backup Password (minimum 10 characters, or an optional 24-character password from the built-in cryptographically secure generator) using <strong>250,000 iterations of PBKDF2-HMAC-SHA256</strong>, a unique random 16-byte salt, a unique random 12-byte IV, header authentication (GCM AAD), and SHA-256 integrity checksums.
-        </li>
-        <li>
-          <strong>No Plaintext Full Backup Export:</strong> Unencrypted full backup creation is disabled in v1.2.40, and temporary staging files are deleted immediately after encryption. Manual saves via Android Storage Access Framework or iOS Files may carry a <code>.zip</code> extension for file-picker compatibility while containing the encrypted <code>TPC_ENC1</code> payload; cloud backups use <code>.tpcenc</code>.
-        </li>
-        <li>
-          <strong>Passphrase Custody &amp; Hardware Key Caching:</strong> For manual encrypted backups, your Backup Password is never saved by TPC and cannot be recovered by Knight Innovations LLC if forgotten. If—and only if—you explicitly enable <strong>Automatic Cloud Backup</strong> on your device, your backup passphrase is stored locally inside your device&rsquo;s hardware-backed <strong>Android Keystore</strong> or <strong>Apple iOS Keychain</strong> so scheduled backups can run on that device without sending your passphrase to Knight Innovations LLC, Google, or Apple. To restore on a new device, you must enter your Backup Password yourself.
-        </li>
-      </ul>
-
-      <h3>B. Legacy Unencrypted Backup Import Compatibility</h3>
-      <p>
-        So existing participants are never locked out of older archives created prior to encrypted backups, the Restore tool can still inspect and import previously created unencrypted legacy <code>.zip</code> archives when you explicitly choose one (with SHA-256 integrity and Zip-Slip path-traversal safety checks). All newly generated full backups in v1.2.40 are encrypted.
-      </p>
-
-      <h3>C. Participant-Initiated Individual File Exports &amp; Shares (Unencrypted)</h3>
-      <p>
-        When you explicitly choose to generate and save, print, email, or share individual documents or summaries outside Full Data Backup—including:
-      </p>
-      <ul>
-        <li><strong>Expense &amp; Mileage Reports</strong> exported as PDF (<code>.pdf</code>), Excel (<code>.xlsx</code>), or CSV (<code>.csv</code>);</li>
-        <li><strong>Health Measurements Exports</strong> generated offline as PDF (<code>.pdf</code>) or CSV (<code>.csv</code>);</li>
-        <li><strong>ICF PDFs, Cropped/Redacted Document Images, or Extracted/Translated Text</strong> saved or shared via the system Share Sheet; or</li>
-        <li><strong>Study Tracker Visit Summaries</strong> shared via email or native Share Sheet;</li>
-      </ul>
-      <p>
-        those individual files are exported as <strong>standard unencrypted files or text</strong> so you can view, print, submit, or share them with clinics, tax preparers, or family members. Once exported or shared outside the App, those files are under your custody and subject to the storage or recipient services you choose.
-      </p>
-    </section>
-
-    <section id="cloud-backup" class="card">
-      <h2>5. Optional Opt-In Encrypted Cloud Backup <span class="badge badge-operational">Off by Default — Opt-In Only</span></h2>
-      <p>
-        Automatic Cloud Backup is <strong>off by default</strong>. If you explicitly choose to authorize and enable it inside <em>Data Backup &amp; Restore</em>, TPC uploads only your client-side <strong>AES-256-GCM encrypted <code>.tpcenc</code> archives</strong> (along with minimal non-content archive metadata such as timestamp, SHA-256 digest, and record counts) directly from your device to your own personal cloud storage:
-      </p>
-      <ul>
-        <li>
-          <strong>Android — Google Drive Hidden App Data (<code>drive.appdata</code>):</strong>
-          Uses Google Identity Authorization (<code>play-services-auth</code>) requesting strictly the least-privilege scope <code>https://www.googleapis.com/auth/drive.appdata</code>. TPC has <strong>zero visibility or access</strong> to any personal files, photos, or folders in your Google Drive—only its hidden app-private backup files (<code>tpc_cloud_backup_latest.tpcenc</code> and <code>tpc_cloud_backup_prev.tpcenc</code>). You may disconnect and revoke TPC&rsquo;s OAuth token anytime inside the App or through your Google Account Connected Apps settings.
-        </li>
-        <li>
-          <strong>iOS &amp; iPadOS — Private Apple iCloud Drive Container:</strong>
-          Uses Apple&rsquo;s private non-public CloudDocuments ubiquity container (<code>iCloud.com.theparticipantconnection.app</code>), stored exclusively in your signed-in Apple Account&rsquo;s iCloud Drive.
-        </li>
-        <li>
-          <strong>Zero-Plaintext Upload Enforcement &amp; Provisioning Note:</strong> Native guards verify the <code>TPC_ENC1</code> cryptographic header and local SHA-256 checksum before any network transfer begins. Neither Knight Innovations LLC, Google, nor Apple receives unencrypted document contents or your Backup Password in cloud backup uploads. Activation of automatic Google Drive / iCloud Drive authorization requires active platform OAuth/iCloud entitlement configuration for the store release build; manual encrypted export to device storage or any storage provider you choose is always available.
-        </li>
-      </ul>
-    </section>
-
-    <section id="online-features" class="card">
-      <h2>6. Online Features, Platform SDK Diagnostics &amp; Third-Party Services</h2>
-      <p>
-        TPC contains <strong>no advertisements</strong>, <strong>no behavioral ad trackers</strong>, and <strong>no developer analytics or crash-reporting SDKs</strong>. To ensure complete transparency, every feature and bundled platform library that may communicate over the network in v1.2.40 (Build 142) is disclosed below:
-      </p>
-
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Feature / Component</th>
-              <th>When Network Is Used</th>
-              <th>Data Involved</th>
-              <th>Third-Party Service &amp; User Controls</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td data-label="Feature / Component"><strong>Document Scanning, OCR &amp; Translation</strong><br /><em>(Google ML Kit on Android; Apple VisionKit / Vision on iOS)</em></td>
-              <td data-label="When Network Is Used">
-                <strong>Android:</strong> First-time HTTPS download (~30 MB) when requesting a non-English ML Kit translation language pack; plus standard Google ML Kit / Google Play Services SDK operational diagnostics.<br />
-                <strong>iOS / iPadOS:</strong> Offline.
-              </td>
-              <td data-label="Data Involved">
-                Document scanning, OCR, and translation execute <strong>on-device</strong>. <strong>Your document photos, PDFs, OCR text, and translations are NOT uploaded to Knight Innovations LLC or Google ML Kit.</strong> On Android, bundled <code>com.google.mlkit</code> / <code>play-services-mlkit-*</code> and <code>datatransport</code> libraries automatically send limited technical SDK diagnostics and device/app metadata (device model, OS version, app package/version, model download events, API latency/error metrics, and technical installation identifiers) over HTTPS to Google.
-              </td>
-              <td data-label="Third-Party Service &amp; User Controls">
-                Governed by <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener noreferrer">Google ML Kit Android Data Disclosure</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. Knight Innovations LLC does not receive or link this telemetry. Built-in offline clinical dictionary translation works without internet on both platforms.
-              </td>
-            </tr>
-            <tr>
-              <td data-label="Feature / Component"><strong>Driving Route Mileage Lookup</strong><br /><em>(Expense &amp; Mileage Tracker)</em></td>
-              <td data-label="When Network Is Used">Only when you accept the route-lookup privacy notice and tap <em>&ldquo;Compute Route Mileage.&rdquo;</em></td>
-              <td data-label="Data Involved">User-entered starting and destination locations. Accidental email addresses and protocol/subject/participant ID patterns are stripped client-side before sending.</td>
-              <td data-label="Third-Party Service &amp; User Controls">Sent over HTTPS to <strong>Esri ArcGIS World Geocoder</strong> (<code>geocode.arcgis.com</code>), <strong>OpenStreetMap Nominatim</strong> (<code>nominatim.openstreetmap.org</code>), and <strong>OSRM</strong> (<code>router.project-osrm.org</code> / <code>routing.openstreetmap.de</code>). Choose <em>&ldquo;Enter Mileage Manually&rdquo;</em> for 100% offline use.</td>
-            </tr>
-            <tr>
-              <td data-label="Feature / Component"><strong>Subscriptions &amp; Store Billing</strong></td>
-              <td data-label="When Network Is Used">When viewing store prices, subscribing, verifying status, or restoring purchases.</td>
-              <td data-label="Data Involved">Subscription product IDs, active/renewal status, and store purchase receipts/tokens verified through the platform store. Knight Innovations LLC never receives payment cards or bank details.</td>
-              <td data-label="Third-Party Service &amp; User Controls">Processed exclusively by <strong>Google Play Billing</strong> (Android, Billing Library 9.1.0) or <strong>Apple StoreKit 2</strong> (iOS / iPadOS) under Google Play or Apple terms.</td>
-            </tr>
-            <tr>
-              <td data-label="Feature / Component"><strong>Participant Resources &amp; Spreadsheets</strong></td>
-              <td data-label="When Network Is Used">Only when you tap a Google Docs/Sheets reference link or <em>Download Latest Excel / CSV</em>.</td>
-              <td data-label="Data Involved">Standard HTTPS request (including your IP address and device HTTP headers) to public read-only Google Docs/Sheets URLs.</td>
-              <td data-label="Third-Party Service &amp; User Controls">Opens in your browser/Google app or downloads locally via <code>FileSystem.downloadAsync</code>. Governed by Google&rsquo;s Privacy Policy.</td>
-            </tr>
-            <tr>
-              <td data-label="Feature / Component"><strong>Optional Public Oppie Demo Links (Telegram)</strong></td>
-              <td data-label="When Network Is Used">Only when you tap an optional public Oppie Demo link inside Onboarding Step 4 or the Study Opps preview modal.</td>
-              <td data-label="Data Involved">Opens external public Telegram demo links (<code>@OppieDemoBot</code> or 5 public demo channels showing fictional sample announcements) or the Telegram app store page. TPC does not send your local vault data or identity to Telegram.</td>
-              <td data-label="Third-Party Service &amp; User Controls">Governed by Telegram&rsquo;s Privacy Policy and the separate <strong>Oppie Study Discovery Privacy Policy</strong> on the Knight Innovations LLC website. Live paid Study Opps channels remain pending launch (Section 9).</td>
-            </tr>
-            <tr>
-              <td data-label="Feature / Component"><strong>Local Reminders &amp; Home Screen Shortcut</strong></td>
-              <td data-label="When Network Is Used">None required (scheduled and executed locally on your device).</td>
-              <td data-label="Data Involved">Visit/countdown/packing reminder labels and dates stay in local OS notification storage. The optional Android <em>TPC Shopping Cart</em> pinned shortcut (<code>ShortcutManagerCompat</code>) opens your local Shopping Lists directly without network traffic.</td>
-              <td data-label="Third-Party Service &amp; User Controls">TPC does <strong>not</strong> use Firebase projects, bundle <code>google-services.json</code>, request push tokens, or send remote push notifications (although <code>expo-notifications</code> transitively includes standard Android FCM receiver declarations in the compiled manifest).</td>
-            </tr>
-            <tr>
-              <td data-label="Feature / Component"><strong>External App Handoffs</strong><br /><em>(ChatGPT, Calendar, Phone, Email, Maps, Clock, Share)</em></td>
-              <td data-label="When Network Is Used">Only when you explicitly tap <em>Ask ChatGPT</em>, <em>Add to Calendar</em>, a phone/email link, Maps, <em>Set Alarm</em>, or Share.</td>
-              <td data-label="Data Involved">
-                <strong>Ask ChatGPT:</strong> Requires an explicit privacy confirmation checkbox and offers automatic redaction of dates, phone numbers, emails, IDs, and signatures before copying/opening.<br />
-                <strong>Calendar:</strong> Writes only the appointment/departure details you choose (TPC does not read your existing calendar events).
-              </td>
-              <td data-label="Third-Party Service &amp; User Controls">Handled by ChatGPT (<code>chatgpt.com</code>), Apple/Google Calendar, Phone, Mail, Maps, or your chosen Share target under each provider&rsquo;s own privacy policy.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="permissions" class="card">
-      <h2>7. Device Permissions &amp; Biometric Privacy <span class="badge badge-operational">All Permissions Optional</span></h2>
-      <p>
-        Every runtime device permission in TPC is optional and requested in context when you choose the corresponding feature. Declining a permission does not block unrelated features of the App.
-      </p>
-      <ul>
-        <li>
-          <strong>Camera &amp; Photo Library / Document Files:</strong> Used strictly when you choose to photograph, scan, import, crop, redact, or export personal documents (such as Informed Consent pages, IDs, medical records, or expense receipts) or pick an encrypted backup archive to restore. Microphone permission is explicitly disabled (<code>microphonePermission: false</code>).
-        </li>
-        <li>
-          <strong>Notifications, Exact Visit Alarms &amp; Clock Handoff:</strong> Used strictly to schedule, fire, and restore local on-device reminders for study visits, check-in/checkout and follow-up countdowns, and packing departure reminders (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>SET_ALARM</code>, and iOS Time-Sensitive notifications when enabled). Overlay permissions (<code>SYSTEM_ALERT_WINDOW</code>), <code>USE_EXACT_ALARM</code>, and third-party launcher-badge permissions are explicitly removed.
-        </li>
-        <li>
-          <strong>Calendar Access (Add to Calendar):</strong> Used only when you tap <em>Add to Calendar</em>. On iOS 17+, TPC uses write-only event sheets (<code>NSCalendarsWriteOnlyAccessUsageDescription</code> / <code>EKEventEditViewController</code>); on Android and earlier iOS versions, TPC opens the system calendar event composer without reading or harvesting existing calendar events.
-        </li>
-        <li>
-          <strong>Biometric Authentication &amp; Screen Privacy Shield (Opt-In App Lock):</strong> When enabled by you, TPC delegates unlocking to your device&rsquo;s native OS security framework (Android <code>BiometricPrompt</code> / <code>KeyguardManager</code>; iOS <code>LocalAuthentication</code> Face ID, Touch ID, or device passcode). <strong>Knight Innovations LLC and TPC never access, read, store, or transmit biometric templates, fingerprints, facial scans, or device passcodes.</strong> When App Lock is active, TPC enables Android <code>FLAG_SECURE</code> (blocking screenshots and recent-apps previews) and an iOS multitasking privacy shield overlay.
-        </li>
-      </ul>
-    </section>
-
-    <section id="subscriptions" class="card">
-      <h2>8. Subscriptions, Billing &amp; Post-Expiration Data Preservation <span class="badge badge-operational">Active in v1.2.40 (Build 142)</span></h2>
-      <ul>
-        <li>
-          <strong>Free to Download &amp; Explore:</strong> You can download TPC and review disclosures, features, and pricing before subscribing. An active paid subscription unlocks full operational creating and editing access to the App&rsquo;s tools and records.
-        </li>
-        <li>
-          <strong>Subscription Plans (Base USD Pricing):</strong>
+        <div class="summary-card">
+          <h3>Core Local Functionality</h3>
           <ul>
-            <li><strong>Monthly Plan:</strong> <strong>$6.00 USD / month</strong> (Product IDs: <code>tpc_sub_monthly_500</code> on Google Play; <code>com.theparticipantconnection.app.monthly</code> on Apple App Store).</li>
-            <li><strong>Annual Plan:</strong> <strong>$60.00 USD / year</strong> — 12 months for the price of 10 (Product IDs: <code>tpc_sub_annual_5000</code> on Google Play; <code>com.theparticipantconnection.app.annual</code> on Apple App Store).</li>
+            <li>Creating and viewing clinical study schedules, site visits, travel logs, lodging notes, compensation, expenses, packing lists, and health measurements runs strictly on your device.</li>
+            <li>Scanning, reading (on-device OCR), translating, and sealing Informed Consent Forms and personal documents stays on your device.</li>
+            <li>No registration or Knight Innovations LLC server account is required to store or review your personal study records locally.</li>
           </ul>
-          <em>Note:</em> Final regional currency and applicable taxes are displayed by Google Play or the Apple App Store before purchase confirmation. Subscriptions renew automatically unless canceled through your Google Play or Apple Account subscription settings.
-        </li>
-        <li>
-          <strong>No Data Lock-In Upon Expiration:</strong> If your subscription expires or is canceled, your existing locally stored documents and records are <strong>never deleted or held hostage</strong>—you retain read-only viewing access and full ability to export or back up your local records. Active subscribers also receive a local 30-day offline grace window during temporary loss of connectivity.
-        </li>
-      </ul>
+        </div>
+        <div class="summary-card">
+          <h3>Paid Subscriptions &amp; Verification</h3>
+          <ul>
+            <li>Purchasing an auto-renewable subscription, restoring prior purchases, or verifying eligible complimentary/promotional access communicates store verification metadata over HTTPS with Knight Innovations LLC's entitlement service.</li>
+            <li>Expired or canceled subscriptions keep existing local records readable and exportable under our Customer Data Access Policy.</li>
+          </ul>
+        </div>
+        <div class="summary-card">
+          <h3>Optional Services (User-Initiated Only)</h3>
+          <ul>
+            <li>Cross-Device Subscription Sync and optional verified email recovery/alerts.</li>
+            <li>Opt-in encrypted personal cloud backup to your own Google Drive or Apple iCloud storage.</li>
+            <li>On-demand route mileage lookup, optional write-only calendar event export, local biometric App Lock, or manual external reference handoff.</li>
+          </ul>
+        </div>
+      </div>
     </section>
 
-    <section id="study-opps" class="card">
-      <h2>9. Public Oppie Demo Preview &amp; Pending Live TPC Study Opps 👀 <span class="badge badge-coming-soon">Live Subscriber Channels Pending</span></h2>
-      <p>
-        We clearly distinguish between the public demo preview links present in <strong>v1.2.40 (Build 142)</strong> and future paid subscriber channels:
-      </p>
+    <section id="local-data">
+      <h2>3. Local Device Storage &amp; Security Controls</h2>
+      <p>Your personal clinical research organization records are stored on your device under strict operating-system and application safeguards:</p>
       <ul>
-        <li>
-          <strong>Optional Public Oppie Demo Links (Fictional Sample Listings):</strong> Inside Onboarding Step 4 and the Home Screen Study Opps preview modal, participants may optionally tap verified public Telegram links to <code>@OppieDemoBot</code> and five public DEMO channels (<em>All Healthy Volunteers</em>, <em>Seniors</em>, <em>Patient Studies</em>, <em>Early Alerts</em>, and <em>Medical Device Studies</em>) displaying fictional sample announcements. Tapping a link opens Telegram (or a web preview / store install link) externally; TPC does <strong>not</strong> transmit any personal records, documents, or account credentials to Telegram. External Oppie services are governed by Telegram&rsquo;s Privacy Policy and the separate <strong>Oppie Study Discovery Privacy Policy</strong> on the Knight Innovations LLC website.
-        </li>
-        <li>
-          <strong>Live Paid TPC Study Opps 👀 Channels (Pending Launch):</strong> Live private subscriber channel invites and server-side eligibility verification are <strong>not yet active in v1.2.40 (Build 142)</strong>. TPC performs zero Study Opps account linking and zero Study Opps personal data collection. Membership in any free Telegram group does not unlock paid Study Opps channels, and no launch date is guaranteed. Before live Study Opps integration launches, this Privacy Policy will be updated to disclose any new eligibility-verification data flows.
-        </li>
+        <li><strong>On-Device Study &amp; Health Records:</strong> Study calendars, site appointments, travel plans, expense logs, personal notes, blood pressure/weight/BMI entries, and packing lists are saved locally on your phone or tablet.</li>
+        <li><strong>Sealed ICF &amp; Document Wallet:</strong> Document photos, scanned pages, and redactions are stored locally inside your private app sandbox and protected using hardware-backed OS credential storage and authenticated modern encryption.</li>
+        <li><strong>Session Credential Isolation:</strong> Subscription and sync session tokens are stored exclusively inside hardware-backed platform secure storage (Apple Keychain or Android Keystore) and excluded from unencrypted operating-system device backups.</li>
+        <li><strong>Biometric App Lock (Optional):</strong> Face ID, Touch ID, device biometrics, and device passcode checks execute solely through your operating system's native authentication framework. Knight Innovations LLC never receives, collects, or stores biometric templates.</li>
+        <li><strong>Local Reminders Only:</strong> Study countdowns and appointment reminders are scheduled locally on your device. TPC never sends SMS text messages.</li>
       </ul>
     </section>
 
-    <section id="retention" class="card">
-      <h2>10. Data Retention, Deletion, Children&rsquo;s Privacy &amp; Your Rights</h2>
-
-      <h3>Data Retention &amp; How to Delete Everything</h3>
+    <section id="accounts-sync">
+      <h2>4. Account Management &amp; Cross-Device Entitlement Sync</h2>
+      <p>When you start a subscription, restore purchases, verify an authorized access code, or enable Cross-Device Subscription Sync, TPC creates or connects a scoped Knight Innovations LLC entitlement account:</p>
       <ul>
-        <li>
-          <strong>Local Device Records &amp; Documents:</strong> Retained strictly on your device under your sole control until you delete individual records inside the App, clear App Storage in your device Settings (e.g., <em>Android Settings &rarr; Apps &rarr; The Participant Connection &rarr; Storage &rarr; Clear storage</em>), or uninstall TPC. <em>Because Knight Innovations LLC holds no server copy of your local records or documents, clearing storage or uninstalling permanently erases local data unless you previously saved an encrypted backup.</em>
+        <li><strong>Information Handled by Our Entitlement Service:</strong>
+          <ul>
+            <li>A pseudonymous random account identifier and user-controlled Cross-Device Sync recovery key.</li>
+            <li>Random installation identifiers (allowing entitlement synchronization across up to five linked personal devices), operating-system platform type, and general app compatibility metadata.</li>
+            <li>Store purchase validation records and subscription entitlement status received from Apple App Store or Google Play.</li>
+            <li>An optional email address <strong>only</strong> if you voluntarily submit and verify it for Cross-Device Sync recovery, subscriber verification, or study alert preferences, along with your alert opt-in choices.</li>
+          </ul>
         </li>
-        <li>
-          <strong>On-Device Recently Deleted Bin:</strong> Deleted Expense Tracker items move to a local <em>Recently Deleted</em> recovery bin (30-day recovery window) until purged or until App storage is cleared.
-        </li>
-        <li>
-          <strong>Manual &amp; Cloud Backups:</strong> Manually exported backup files remain wherever you saved them until you delete them via your file manager. Opt-in encrypted <code>.tpcenc</code> backups in your Google Drive Hidden App Data or Apple iCloud Drive remain in your personal cloud account until you disconnect or remove them via Backup &amp; Restore controls, Google Account Connected Apps, or Apple iCloud Storage Settings.
-        </li>
-        <li>
-          <strong>Direct Support Emails:</strong> If you email <a href="mailto:theparticipantconnection@gmail.com">theparticipantconnection@gmail.com</a> for support or privacy assistance, Knight Innovations LLC uses your email address and message solely to respond to your request and deletes correspondence upon request unless retention is legally required.
+        <li><strong>Strict Clinical Data Separation:</strong> Your study names, facility details, visit schedules, medical notes, BMI readings, compensation entries, expenses, and ICF document scans are <strong>never</strong> uploaded to Knight Innovations LLC entitlement servers.</li>
+        <li><strong>Account Controls:</strong> You may view linked entitlement status, link or unlink supported devices, sign out of your session, or permanently delete your server account directly inside TPC under <strong>Manage Subscription &amp; Account</strong>.</li>
+      </ul>
+    </section>
+
+    <section id="cloud-backup">
+      <h2>5. Optional Personal Cloud Synchronization &amp; Manual Exports</h2>
+      <ul>
+        <li><strong>Passphrase-Encrypted Full Backups:</strong> When you create an encrypted backup archive, TPC encrypts your local data on-device using modern authenticated encryption derived from a backup passphrase chosen by you. Knight Innovations LLC never sees, stores, or recovers your backup passphrase and cannot decrypt your archive.</li>
+        <li><strong>Optional Personal Cloud Storage Sync:</strong> Only if you explicitly authorize and turn on optional personal cloud backup, TPC saves your encrypted backup archive directly to your own private Google Drive hidden app-data space or your private Apple iCloud Drive container. You may disable cloud backup or disconnect your personal cloud account at any time in Backup Settings.</li>
+        <li><strong>Manual User Exports:</strong> Individual PDF, spreadsheet, image, or document files that you intentionally export through your device's Share Sheet or Files selector are standard unencrypted files under your personal custody once exported.</li>
+      </ul>
+    </section>
+
+    <section id="third-party">
+      <h2>6. Third-Party Services &amp; Device Permissions</h2>
+      <p>Third-party services interact with TPC only for billing, opted-in personal cloud storage, platform-bundled OCR services, or explicit user-initiated actions:</p>
+      <ul>
+        <li><strong>Store Billing Processors:</strong> Subscriptions are billed and processed exclusively by <strong>Apple App Store</strong> (on iPhone and iPad) or <strong>Google Play Billing</strong> (on Android), subject to Apple's and Google's respective privacy terms.</li>
+        <li><strong>On-Device Document Text Recognition &amp; Translation:</strong> Document text extraction and language translation execute locally on your device. On Android devices using Google's on-device ML Kit libraries, Google may deliver language/OCR models and collect limited SDK operational diagnostics as described in Google's published ML Kit SDK privacy documentation.</li>
+        <li><strong>User-Initiated Driving Mileage Estimates:</strong> Only when you explicitly tap <em>Calculate Route</em> in Expense &amp; Mileage Tracking, your entered origin and destination details are queried over HTTPS using ArcGIS World Geocoder, OpenStreetMap Nominatim, and OpenStreetMap / OSRM route-distance services to return mileage estimates.</li>
+        <li><strong>Optional External ICF Reference Handoff:</strong> Only if you explicitly tap the external reference handoff button inside the ICF Educational Guide after confirming the privacy acknowledgment, selected prompt text opens in your browser or ChatGPT application. TPC never uploads ICF photographs or PDFs automatically.</li>
+        <li><strong>Device Permissions (Requested Only When Needed):</strong>
+          <ul>
+            <li><strong>Camera &amp; Photo Library:</strong> Used only when scanning documents, capturing expense receipts, importing backup files, or saving user-requested exports.</li>
+            <li><strong>Calendar Access (Write-Only Where Supported):</strong> Used solely to pre-fill a calendar event when you tap <em>Add to Calendar</em>; TPC never reads or indexes your existing personal calendar events.</li>
+            <li><strong>Local Notifications:</strong> Used only for reminders you configure on your device.</li>
+          </ul>
         </li>
       </ul>
-
-      <h3>Children&rsquo;s Privacy</h3>
-      <p>
-        The Participant Connection is intended exclusively for <strong>adult clinical research participants (ages 18 and older)</strong> and is not directed to children under age 13 (or under age 16 where local law applies). Knight Innovations LLC does not knowingly collect personal information from children. If you believe a child has emailed us personal information, please contact <a href="mailto:theparticipantconnection@gmail.com">theparticipantconnection@gmail.com</a> for prompt deletion.
-      </p>
-
-      <h3>U.S. &amp; International Privacy Rights (New Jersey, U.S. State Privacy Laws, EEA/UK GDPR, Switzerland, Japan &amp; Brazil LGPD)</h3>
-      <p>
-        Because Knight Innovations LLC does not operate central participant accounts or collect your private documents onto developer servers, you exercise direct access, correction, portability, and deletion rights directly inside the App (editing records, encrypted backup/restore, PDF/CSV/Excel exports, cloud disconnect, and local storage erasure). Where applicable data-protection laws (including U.S. state privacy statutes such as the New Jersey Data Privacy Act, EEA/UK GDPR, Swiss FADP, Japan APPI, or Brazil LGPD) apply to support communications or inquiries, you may contact Knight Innovations LLC anytime to request access to or deletion of email correspondence or to raise any privacy question, and you retain the right to lodge a complaint with your applicable data-protection supervisory authority.
-      </p>
-
-      <h3>Future Policy Updates</h3>
-      <p>
-        If we introduce new online capabilities, analytics, or live services in a future release, we will update this page at <a href="https://tpconn.github.io/">https://tpconn.github.io/</a> with a new revision date, retain the original effective date, and provide a clear revision notice.
-      </p>
     </section>
 
-    <section id="terms" class="card terms-card">
-      <h2>11. Terms of Use &amp; Subscription Terms (<code>#terms</code>)</h2>
-      <p>
-        By downloading, accessing, or using <strong>The Participant Connection (TPC)</strong> published by <strong>Knight Innovations LLC</strong>, you agree to the following Terms of Use:
-      </p>
-      <ol>
-        <li>
-          <strong>Educational &amp; Personal Organization Purpose Only — No Medical, Legal, or Tax Advice:</strong>
-          TPC is an independent participant-support, educational reference, and personal document-management tool. It does <strong>not</strong> provide medical, diagnostic, clinical, legal, financial, or tax advice. Nothing in TPC—including OCR text extraction, translations, lab code definitions, drug half-life references, Study Medications tracking, Expense/Tax Recordkeeping Summaries, or linked spreadsheets—determines tax deductibility or substitutes for instructions from your Principal Investigator, study team, healthcare provider, IRB, attorney, or qualified tax advisor.
-        </li>
-        <li>
-          <strong>Does Not Replace Your Official Informed Consent Form (ICF):</strong>
-          Always read and rely on your official IRB-approved Informed Consent Form and follow all instructions, restrictions, visit schedules, and safety guidance provided by your clinical research facility. Automated OCR, translations, and local reminders are personal conveniences only and may contain inaccuracies or depend on your entries and device settings.
-        </li>
-        <li>
-          <strong>Independent Legal Entity &amp; Non-Affiliation:</strong>
-          The Participant Connection is developed and owned solely by <strong>Knight Innovations LLC (New Jersey, United States)</strong> and is not affiliated with, endorsed by, or sponsored by any pharmaceutical sponsor, clinical research facility, Contract Research Organization (CRO), Institutional Review Board (IRB), OpenAI/ChatGPT, Telegram, Google, or Apple.
-        </li>
-        <li>
-          <strong>Subscriptions, Auto-Renewal &amp; Cancellations:</strong>
-          Downloading and previewing disclosures is free; full feature access requires an active paid subscription (<strong>$6.00 USD/month</strong> or <strong>$60.00 USD/year</strong> base tiers, plus applicable taxes and regional currency conversion shown by Google Play or the Apple App Store). Payment is charged to your Google Play or Apple ID account upon confirmation and automatically renews unless canceled in your Google Play or Apple Account settings (typically at least 24 hours before the current period ends). Billing disputes and refunds are governed by Google Play or Apple App Store policies. Upon expiration or cancellation, locally stored records remain viewable and exportable.
-        </li>
-        <li>
-          <strong>Public Oppie Demo &amp; Future Services Disclaimer:</strong>
-          Public Oppie Demo links display fictional sample announcements for informational preview only. Any description of live <em>TPC Study Opps 👀</em> subscriber channels refers to a planned future feature pending final verification and launch activation, with no guaranteed launch date, channel count, or study placement.
-        </li>
-        <li>
-          <strong>Permitted Use, Backups &amp; Limitation of Liability:</strong>
-          Knight Innovations LLC grants you a personal, non-exclusive, non-transferable, revocable license to use TPC for personal organization. You are solely responsible for maintaining encrypted backups of your local records and safeguarding your Backup Password. To the maximum extent permitted by applicable law, TPC is provided &ldquo;AS IS&rdquo; and &ldquo;AS AVAILABLE&rdquo; without warranties of any kind, and Knight Innovations LLC shall not be liable for indirect, incidental, consequential, or lost-data damages arising from reliance on estimates, missed device alarms, forgotten encryption passwords, or external third-party services.
-        </li>
-      </ol>
+    <section id="subscriptions">
+      <h2>7. Subscriptions, Pricing &amp; Expired-Account Protection</h2>
+      <ul>
+        <li><strong>Clear Pricing &amp; No Free Trial:</strong> Downloading TPC and reading public legal and reference information is free. Optional full-feature subscriptions are priced at <strong>$6.00 USD per month</strong> or <strong>$60.00 USD per year</strong> (saving <strong>$12.00 USD</strong> compared with twelve monthly payments; exact localized currency pricing is displayed before purchase by the Apple App Store or Google Play). Standard store plans do not include a free trial or complimentary free months.</li>
+        <li><strong>Automatic Renewal &amp; Cancellation:</strong> Payment is charged to your Apple Account or Google Play Account upon confirmation of purchase. Subscriptions renew automatically unless auto-renew is turned off at least <strong>24 hours before the end of the current billing period</strong> through your Apple Account Settings or Google Play Subscriptions.</li>
+        <li><strong>Offer Codes &amp; Eligible Promotions:</strong> Where offered by Apple App Store or Google Play under official store rules, eligible promotional or offer codes may be redeemed directly through store-supported redemption flows.</li>
+        <li><strong>Permanent Read-Only Data Protection:</strong> Under Knight Innovations LLC's Customer Data Access Policy, an expired or canceled subscription transitions creation and editing tools to read-only access and <strong>never locks you out</strong> of viewing, printing, exporting, or restoring your existing on-device study records.</li>
+      </ul>
     </section>
 
-    <section id="contact" class="card">
-      <h2>12. Developer, Legal Entity &amp; Privacy Contact Information</h2>
-      <p>
-        If you have questions, privacy inquiries, or requests regarding this Privacy Policy, Terms of Use, or <strong>The Participant Connection (TPC)</strong>, please contact the developer:
-      </p>
-      <address class="contact-box">
-        <strong>Application Name:</strong> The Participant Connection (TPC)<br />
-        <strong>Developer / Legal Entity / Data Controller:</strong> Knight Innovations LLC<br />
-        <strong>Location:</strong> New Jersey, United States<br />
-        <strong>Privacy &amp; Support Contact Email:</strong> <a href="mailto:theparticipantconnection@gmail.com">theparticipantconnection@gmail.com</a><br />
-        <strong>Official Public Privacy Policy URL:</strong> <a href="https://tpconn.github.io/">https://tpconn.github.io/</a><br />
-        <strong>Terms of Use Anchor URL:</strong> <a href="https://tpconn.github.io/#terms">https://tpconn.github.io/#terms</a><br />
-        <strong>Android Package / iOS Bundle ID:</strong> <code>com.theparticipantconnection.app</code> (Apple App ID: <code>6831811813</code>)
-      </address>
+    <section id="retention-deletion">
+      <h2>8. Data Retention, Self-Service Account Deletion &amp; Audience Age</h2>
+      <ul>
+        <li><strong>Self-Service Account Deletion Inside TPC:</strong> To delete your server account immediately, open TPC &rarr; <strong>Manage Subscription &amp; Account &rarr; Cross-Device Sync &amp; Account &rarr; Delete TPC Account</strong> and confirm deletion.</li>
+        <li><strong>Support-Assisted Deletion &amp; Web Guide:</strong> If you no longer have access to the app, email <a href="mailto:contact@knightinnovationsllc.com">contact@knightinnovationsllc.com</a> with your recovery key identifier or verified email address, or review our permanent instructions at <a href="https://www.knightinnovationsllc.com/account-deletion#tpc" target="_blank" rel="noopener">knightinnovationsllc.com/account-deletion#tpc</a>.</li>
+        <li><strong>What Is Deleted Immediately:</strong> Your Knight Innovations LLC server account record, Cross-Device Sync recovery key, linked device session records, optional verified email address, and notification preferences are permanently erased from active server storage.</li>
+        <li><strong>What Remains Under Your Control &amp; Store Billing Notice:</strong> Deleting your server account preserves your locally stored clinical study records on your device (which you may erase anytime via in-app reset, OS storage clearing, or uninstalling the app). Deleting an account or uninstalling TPC does <strong>not</strong> cancel an active Apple App Store or Google Play subscription; cancel directly in Apple Account Settings or Google Play Subscriptions.</li>
+        <li><strong>Retention Schedule &amp; Legal Exceptions:</strong> Active server entitlement and optional sync records are retained while your account or subscription relationship remains active. After account deletion, only minimal de-identified deletion audit timestamps and transaction/tax/fraud-prevention records required by law or store compliance rules may be retained for legally mandated periods.</li>
+        <li><strong>Intended Audience &amp; Minimum Age:</strong> TPC is designed for adult clinical research participants and caregivers (typically ages <strong>18+</strong> where legal adulthood governs research consent) and is never directed to children under 13 (or the higher minimum digital consent age in applicable jurisdictions).</li>
+      </ul>
+    </section>
+
+    <section id="health-disclaimer">
+      <h2>9. Medical, Health (BMI) &amp; Clinical Research Disclaimers</h2>
+      <div class="notice-box">
+        <strong>Informational Personal Organization Tool Only &mdash; Not Medical, Diagnostic, Legal, or Financial Advice:</strong><br />
+        Standard Adult Body Mass Index (BMI) reference categories presented in TPC follow publicly published guidance from the <strong>U.S. Centers for Disease Control and Prevention (CDC)</strong>, the <strong>World Health Organization (WHO)</strong>, and the <strong>NIH National Heart, Lung, and Blood Institute (NHLBI)</strong> (18.5 / 25.0 / 30.0 kg/m&sup2; thresholds). Reference tables, calculators, and educational study previews are provided strictly for personal organization and general education and do not constitute medical diagnosis, treatment advice, clinical eligibility guarantees, or tax/legal advice. Always confirm study protocols, eligibility, dosing, and consent terms directly with your study coordinator, Principal Investigator, healthcare provider, or IRB-approved Informed Consent Form.
+      </div>
+    </section>
+
+    <section id="terms">
+      <h2>10. Terms of Use &amp; End User License Agreement (EULA)</h2>
+      <p>By downloading, installing, or using The Participant Connection (TPC), you agree to these Terms of Use published by Knight Innovations LLC. When obtained from the Apple App Store, your use of the iOS/iPadOS application is also governed by the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard End User License Agreement (EULA)</a>.</p>
+      <ul>
+        <li><strong>Limited Personal License:</strong> Knight Innovations LLC grants you a revocable, non-exclusive, non-transferable, non-sublicensable license to use TPC strictly for personal, non-commercial clinical research participation organization and permitted evaluation.</li>
+        <li><strong>Independent Publisher:</strong> TPC and Knight Innovations LLC operate independently and are not affiliated with, endorsed by, or acting on behalf of any contract research organization (CRO), institutional review board (IRB), pharmaceutical sponsor, Apple, Google, or OpenAI.</li>
+        <li><strong>Acceptable Use &amp; Account Security:</strong> You may not reverse-engineer entitlement controls, attempt unauthorized access to backend services, or use the service unlawfully. You are responsible for safeguarding your device passcode, Cross-Device Sync recovery key, and encrypted backup passphrase.</li>
+        <li><strong>Warranties &amp; Limitation of Liability:</strong> To the maximum extent permitted by applicable law, TPC and related services are provided &ldquo;AS IS&rdquo; and &ldquo;AS AVAILABLE&rdquo; without warranties of uninterrupted availability, third-party study acceptance, or compatibility with third-party portals.</li>
+        <li><strong>Changes to Legal Terms:</strong> Whenever actual data-handling practices or legal requirements materially change, we update this page, increment the independent Legal Document Revision number, update the Last Updated date, and maintain these permanent URLs so your access remains uninterrupted.</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>11. Customer Support &amp; Permanent Legal URLs</h2>
+      <ul>
+        <li><strong>Publisher:</strong> Knight Innovations LLC (South Jersey / New Jersey, United States) &bull; <a href="https://www.knightinnovationsllc.com/" target="_blank" rel="noopener">https://www.knightinnovationsllc.com/</a></li>
+        <li><strong>Privacy &amp; Customer Support Email:</strong> <a href="mailto:contact@knightinnovationsllc.com">contact@knightinnovationsllc.com</a> &bull; <a href="https://www.knightinnovationsllc.com/contact" target="_blank" rel="noopener">Contact Form</a></li>
+        <li><strong>Permanent Privacy Policy URL:</strong> <a href="https://tpconn.github.io/">https://tpconn.github.io/</a></li>
+        <li><strong>Permanent Terms of Use URL:</strong> <a href="https://tpconn.github.io/#terms">https://tpconn.github.io/#terms</a></li>
+        <li><strong>Permanent Account &amp; Data Deletion Instructions:</strong> <a href="https://www.knightinnovationsllc.com/account-deletion#tpc" target="_blank" rel="noopener">https://www.knightinnovationsllc.com/account-deletion#tpc</a></li>
+        <li><strong>Apple Standard EULA:</strong> <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</a></li>
+      </ul>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 Knight Innovations LLC (New Jersey, United States). All rights reserved. &bull; The Participant Connection (TPC) v1.2.40 (Build 142)</p>
-    <p>Original Effective Date: November 5, 2026 &bull; Last Revised: November 24, 2026 &bull; Official URL: <a href="https://tpconn.github.io/">https://tpconn.github.io/</a></p>
+    &copy; 2026 Knight Innovations LLC &bull; Proudly American-Owned &bull; Based in South Jersey, USA<br />
+    The Participant Connection (TPC) &bull; Privacy Policy &amp; Terms of Use (Revision 2.0) &bull; <a href="https://tpconn.github.io/">Privacy Policy</a> &bull; <a href="https://tpconn.github.io/#terms">Terms of Use</a>
   </footer>
 </body>
 </html>
